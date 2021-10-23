@@ -1,0 +1,30 @@
+.wprp-bar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: var(--wprp-height, 4px);
+	background: var(--wprp-track, transparent);
+	z-index: 99999;
+	pointer-events: none;
+}
+
+.admin-bar .wprp-bar { top: 32px; }
+@media (max-width: 782px) {
+	.admin-bar .wprp-bar { top: 46px; }
+}
+
+.wprp-bar span {
+	display: block;
+	height: 100%;
+	background: var(--wprp-color, #2271b1);
+	transform: scaleX(0);
+	transform-origin: 0 50%;
+	will-change: transform;
+}
+
+.wprp-meta {
+	font-size: .875em;
+	opacity: .75;
+	margin-bottom: 1.25em;
+}
