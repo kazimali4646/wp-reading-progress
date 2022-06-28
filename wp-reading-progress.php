@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Reading Progress
  * Description:       A reading progress bar and estimated reading time for posts.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 5.6
  * Requires PHP:      7.4
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPRP_VERSION', '1.0.1' );
+define( 'WPRP_VERSION', '1.0.2' );
 
 /**
  * Words per minute used for the estimate. Filterable.

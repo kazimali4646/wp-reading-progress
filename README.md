@@ -41,7 +41,7 @@ add_filter( 'wprp_content_selector', fn() => '.my-article-body' );
 ## Requirements
 
 - Requires: WordPress 5.6+, PHP 7.4+
-- Tested up to: WordPress 5.9
+- Tested up to: WordPress 6.0
 
 ## License
 
