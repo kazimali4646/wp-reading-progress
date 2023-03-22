@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2023-03-22
+
+- Add wprp_content_selector filter
+
 ## 1.0.3 - 2022-11-08
 
 - Tested with WordPress 6.1
