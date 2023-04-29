@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2023-04-29
+
+- Use requestAnimationFrame for smoother scrolling
+
 ## 1.1.1 - 2023-04-28
 
 - Tested with WordPress 6.2
