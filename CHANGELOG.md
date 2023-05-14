@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 - 2023-05-14
+
+- Offset the bar below the admin bar on mobile
+
 ## 1.1.2 - 2023-04-29
 
 - Use requestAnimationFrame for smoother scrolling
