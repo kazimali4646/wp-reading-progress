@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 - 2023-06-22
+
+- Count images in the reading time estimate
+
 ## 1.1.3 - 2023-05-14
 
 - Offset the bar below the admin bar on mobile
