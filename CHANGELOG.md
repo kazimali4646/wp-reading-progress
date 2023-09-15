@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5 - 2023-09-15
+
+- Tested with WordPress 6.3
+
 ## 1.1.4 - 2023-06-22
 
 - Count images in the reading time estimate
